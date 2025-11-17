@@ -1,0 +1,16 @@
+1. Push your frontend project into GIT
+2. Push your backend project into GIT
+3. Create 2 repositories in Docker hub for FE & BE
+       Ex: chetan31840/k8sfes201:v1 , chetan31840/k8sbes201:v1
+4. Build image for FE
+           CMD : docker build -f Dockerfile.frontend -t chetan31840/k8sfes201:v1
+5. Push FE project into Docker Hub
+           CMD : docker push chetan31840/k8sfes201:v1
+6. Build image for BE
+           CMD: docker build -f Dockerfile.backend -t chetan31840/k8sbes201:v1
+7. Push BE project into Docker Hub
+           CMD : docker push chetan31840/k8sbes201:v1
+8. Deploy the fullstack project
+           CMD : kubectl apply -f fullstack-deployment.yaml
+
+ Required files: Dockerfile.frontend, Dockerfile.backend, fullstack-deployment.yaml
